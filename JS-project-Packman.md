@@ -7,5 +7,5 @@ The goal of the game is to accumulate points by eating all the Pac-Dots in the m
  
 ### Functionality & MVP
 
-  - [] Hear sounds on collision and packman movement
+  - [ ] Hear sounds on collision and packman movement
   - 
