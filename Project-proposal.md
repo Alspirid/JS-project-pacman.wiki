@@ -12,3 +12,9 @@ The four ghosts roam the maze, trying to kill Pac-Man. If any of the ghosts hit 
  - [ ] The "ghosts" will chase the packman inside the maze trying to hit the packman
  - [ ] User will hear sounds on collision and packman movement
  - [ ] The game will have a start, pause, and reset options
+
+### Wireframe
+The app will consist of a single screen with the canvas, playback controls, volume control, score and level.
+On the top of the canvas there will be the Play Score and the Game level. The canvas includes the maze and play characters: the packman and the ghosts. Playback control below the canvas will include play, pause and restart buttons.
+
+
