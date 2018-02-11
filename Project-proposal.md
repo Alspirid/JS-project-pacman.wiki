@@ -8,6 +8,7 @@ The four ghosts roam the maze, trying to kill Pac-Man. If any of the ghosts hit 
  
 ### Functionality & MVP
 
- - [ ] Control of the mov
- - [ ] Hear sounds on collision and packman movement
- - [ ] Start, pause, and reset the game
+ - [ ] User can control packman and move it inside the board
+ - [ ] The "ghosts" will chase the packman inside the maze trying to hit the packman
+ - [ ] User will hear sounds on collision and packman movement
+ - [ ] The game will have a start, pause, and reset options
