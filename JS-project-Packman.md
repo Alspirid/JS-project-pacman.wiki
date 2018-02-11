@@ -1,4 +1,4 @@
-#JS-project-Packman
+# JS-project-Packman
 
 ### Background and overview
 Packman is a well known arcade video game from 1980 originally created by Namco in Japan. The game represents a game board, with a maze.
