@@ -1,4 +1,4 @@
-# JS-project-Packman
+# Packman
 
 ### Background and overview
 Packman is a well known arcade video game from 1980 originally created by Namco in Japan. The game represents a game board, with a maze.
@@ -32,3 +32,6 @@ In addition to the webpack entry file, there will be three scripts involved into
 - audio.js - this script will handle the audio logic and the creation of AudioEvents based on the input parameters outlined above. The programming paradigm will be an audio graph consisting of buffers and processing nodes, all connected into a master bus, and referencing a global AudioContext with its own timeline.
 
 ### Implementation timeline
+- [x] Finish canvas and momentum collision on the packman project
+
+#### Day 1
