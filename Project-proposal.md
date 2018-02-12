@@ -27,4 +27,8 @@ This project will be implemented with the following technologies:
 - Webpack to bundle and serve up the various scripts.
 
 In addition to the webpack entry file, there will be three scripts involved into this project:
-- 
+- board.js - this script will handle the logic for creating and updating different DOM elements
+- packman.js - will handle logic of moving elements over the canvas
+- audio.js - this script will handle the audio logic and the creation of AudioEvents based on the input parameters outlined above. The programming paradigm will be an audio graph consisting of buffers and processing nodes, all connected into a master bus, and referencing a global AudioContext with its own timeline.
+
+### Implementation timeline
