@@ -1,21 +1,20 @@
-# Packman
+# Packmanball
 
 ### Background and overview
-Packman is a well known arcade video game from 1980 originally created by Namco in Japan. The game represents a game board, with a maze.
-There are main character Packman and several enemies also known as "monsters" or "ghosts" moving inside the maze. 
-The goal of the game is to accumulate points by eating all the Pac-Dots in the maze, completing that 'stage' of the game and starting the next stage and maze of Pac-dots.
-The four ghosts roam the maze, trying to kill Pac-Man. If any of the ghosts hit Pac-Man, he loses a life; when all lives have been lost, the game is over. 
+Packmanball is a game based on a well known arcade video game Pacman from 1980 originally created by Namco in Japan. The Packmanball represents a game board, the packman, several enemies aka "ghosts" and a ball randomly generated on the board.
+The goal of the game is to hit the ball by moving the Packman to it.
+The enemies will work the same way as in the original packman trying to catch the packman, sometimes they have a higher speed. In order to make the game playable and enjoyable the board wouldn't have a maze inside or boundaries. So if the packman moves out of the board for example on the right side it will re-appear on the left side of the board. The player will get score if he/she get a ball and computer(enemies) will get a score if the packman get hit by the enemies. The packmanball game is over when a player or enemies achieved a score of 21 points.
  
 ### Functionality & MVP
 
  - [ ] User can control packman and move it inside the board
- - [ ] The "ghosts" will chase the packman inside the maze trying to hit the packman
+ - [ ] The "ghosts" will chase the packman inside the board trying to hit the packman
  - [ ] User will hear sounds on collision and packman movement
  - [ ] The game will have a start, pause, and reset options
 
 ### Wireframe
 The app will consist of a single screen with the canvas, playback controls, volume control, score and level.
-On the top of the canvas there will be the Play Score and the Game level. The canvas includes the maze and play characters: the packman and the ghosts. Playback control below the canvas will include play, pause and restart buttons.
+On the top of the canvas there will be the Play Score and the Game level. The canvas includes the ball and two types of characters: the packman and the ghosts. Playback control below the canvas will include play, pause and restart buttons.
 
 ![](https://github.com/Alspirid/JS-project-pacman/blob/master/assets/wireframe.png)
 
