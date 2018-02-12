@@ -18,3 +18,13 @@ The app will consist of a single screen with the canvas, playback controls, volu
 On the top of the canvas there will be the Play Score and the Game level. The canvas includes the maze and play characters: the packman and the ghosts. Playback control below the canvas will include play, pause and restart buttons.
 
 ![](https://github.com/Alspirid/JS-project-pacman/blob/master/assets/wireframe.png)
+
+### Architecture and Technologies
+This project will be implemented with the following technologies:
+- Vanilla JavaScript for overall structure and game logic
+- HTML5 Canvas for DOM manipulation and rendering,
+- Web Audio API for sound generation, processing and control. WebAudioAPI allows for simultaneous sounds with more dependable time triggering
+- Webpack to bundle and serve up the various scripts.
+
+In addition to the webpack entry file, there will be three scripts involved into this project:
+- 
